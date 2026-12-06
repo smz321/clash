@@ -1,0 +1,13 @@
+# 名称: KKBOX
+# 作者: smz321
+
+# 域名匹配
+DOMAIN,edge-kkbox-cf.kfs.io
+DOMAIN,api-kkbox-audio.qp.kkbox.com.tw
+
+# 域名后缀匹配
+DOMAIN-SUFFIX,kfs.io
+DOMAIN-SUFFIX,kkbox.com.tw
+
+# 域名关键字匹配
+DOMAIN-KEYWORD,kkbox
